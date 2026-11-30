@@ -3,7 +3,7 @@
 > **Estás en la rama `soluciones`.** Aquí puedes consultar las soluciones
 > completas, pero te recomendamos intentar primero los ejercicios. Para volver
 > al taller sin spoilers, abre la
-> [rama principal](https://github.com/alvaro-co/intro-python-taller/tree/main).
+> [rama principal](https://github.com/alvaro-co/taller-python/tree/main).
 
 ¡Bienvenido/a! En este taller de **30 minutos** vas a pasar de C/C++ a escribir
 Python idiomático resolviendo cuatro ejercicios progresivos. No hace falta
@@ -25,7 +25,7 @@ y métodos especiales.
 ## Contenido del repositorio
 
 ```text
-intro-python-taller/
+taller-python/
 ├── README.md
 ├── .gitignore
 ├── requirements.txt
@@ -105,8 +105,8 @@ sudo pacman -S python
 ### 2.1. Clona el repositorio y entra en la carpeta
 
 ```bash
-git clone https://github.com/alvaro-co/intro-python-taller.git
-cd intro-python-taller
+git clone https://github.com/alvaro-co/taller-python.git
+cd taller-python
 ```
 
 > **¿No tienes Git?** En GitHub pulsa el botón verde **Code → Download ZIP**,
@@ -185,7 +185,7 @@ Ejecuta `pytest` desde la carpeta raíz del proyecto (la que contiene
 `ejercicios/` y `tests/`) y comprueba que el entorno virtual está activo:
 
 ```bash
-cd intro-python-taller
+cd taller-python
 source .venv/bin/activate   # macOS/Linux
 pytest
 ```
@@ -268,11 +268,11 @@ python soluciones/ej2_anagramas.py
 python soluciones/ej3_parking.py
 ```
 
-- [Abrir la carpeta de soluciones en la rama `soluciones`](https://github.com/alvaro-co/intro-python-taller/tree/soluciones/soluciones)
-- [Nivel 0 — FizzBuzz](https://github.com/alvaro-co/intro-python-taller/blob/soluciones/soluciones/ej0_fizzbuzz.py)
-- [Nivel 1 — Palíndromos](https://github.com/alvaro-co/intro-python-taller/blob/soluciones/soluciones/ej1_palindromos.py)
-- [Nivel 2 — Anagramas](https://github.com/alvaro-co/intro-python-taller/blob/soluciones/soluciones/ej2_anagramas.py)
-- [Nivel 3 — Parking](https://github.com/alvaro-co/intro-python-taller/blob/soluciones/soluciones/ej3_parking.py)
+- [Abrir la carpeta de soluciones en la rama `soluciones`](https://github.com/alvaro-co/taller-python/tree/soluciones/soluciones)
+- [Nivel 0 — FizzBuzz](https://github.com/alvaro-co/taller-python/blob/soluciones/soluciones/ej0_fizzbuzz.py)
+- [Nivel 1 — Palíndromos](https://github.com/alvaro-co/taller-python/blob/soluciones/soluciones/ej1_palindromos.py)
+- [Nivel 2 — Anagramas](https://github.com/alvaro-co/taller-python/blob/soluciones/soluciones/ej2_anagramas.py)
+- [Nivel 3 — Parking](https://github.com/alvaro-co/taller-python/blob/soluciones/soluciones/ej3_parking.py)
 
 <details>
 <summary>Ver las soluciones desde la terminal (opcional)</summary>
