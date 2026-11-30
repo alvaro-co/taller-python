@@ -17,12 +17,6 @@ Ejemplos
 
 >>> fizzbuzz(15)[-1]
 'FizzBuzz'
-
-Pistas
-------
-- ``range(1, n + 1)`` genera los números del 1 al n.
-- El operador ``%`` permite comprobar si un número es múltiplo de otro.
-- Puedes usar un bucle ``for`` o una list comprehension.
 """
 
 
@@ -35,3 +29,11 @@ if __name__ == "__main__":
     resultado = fizzbuzz(15)
     print("FizzBuzz del 1 al 15:")
     print("\n".join(resultado))
+
+
+# -----------------------------------------------------------------------------
+# Pistas
+# -----------------------------------------------------------------------------
+# - range(1, n + 1) genera los números del 1 al n.
+# - El operador % permite comprobar si un número es múltiplo de otro.
+# - Puedes usar un bucle for o una list comprehension.

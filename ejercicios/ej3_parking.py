@@ -20,14 +20,6 @@ False
 'Plazas libres -> Grandes: 0, Medianas: 1, Pequeñas: 1'
 >>> len(parking)
 2
-
-Pistas
-------
-- Guarda las plazas en un diccionario ``{1: big, 2: medium, 3: small}``.
-- ``__init__`` se ejecuta al crear el objeto.
-- ``__str__`` define el texto que devuelve ``str(objeto)``.
-- ``__len__`` define el número que devuelve ``len(objeto)``.
-- ``sum(self.plazas.values())`` suma todas las plazas libres.
 """
 
 
@@ -65,3 +57,13 @@ if __name__ == "__main__":
         print(f"add_car({tipo}) -> {parking.add_car(tipo)}")
     print(parking)
     print(f"Plazas libres en total: {len(parking)}")
+
+
+# -----------------------------------------------------------------------------
+# Pistas
+# -----------------------------------------------------------------------------
+# - Guarda las plazas en un diccionario {1: big, 2: medium, 3: small}.
+# - __init__ se ejecuta al crear el objeto.
+# - __str__ define el texto que devuelve str(objeto).
+# - __len__ define el número que devuelve len(objeto).
+# - sum(self.plazas.values()) suma todas las plazas libres.

@@ -14,14 +14,6 @@ False
 
 >>> contar_palindromos_archivo("inputs/frases.txt")
 8
-
-Pistas
-------
-- ``caracter.isalnum()`` indica si un carácter es una letra o un número.
-- Una list comprehension puede quedarse solo con los caracteres válidos.
-- El slicing ``[::-1]`` invierte una lista o un string.
-- Abre el archivo con ``with open(ruta, encoding="utf-8") as archivo:``.
-- Captura ``FileNotFoundError`` con ``try``/``except``.
 """
 
 from pathlib import Path
@@ -55,3 +47,13 @@ if __name__ == "__main__":
         "Palíndromos encontrados en "
         f"{RUTA_FRASES.name}: {contar_palindromos_archivo(str(RUTA_FRASES))}"
     )
+
+
+# -----------------------------------------------------------------------------
+# Pistas
+# -----------------------------------------------------------------------------
+# - caracter.isalnum() indica si un carácter es una letra o un número.
+# - Una list comprehension puede quedarse solo con los caracteres válidos.
+# - El slicing [::-1] invierte una lista o un string.
+# - Abre el archivo con with open(ruta, encoding="utf-8") as archivo:
+# - Captura FileNotFoundError con try/except.
