@@ -10,15 +10,6 @@ Ejemplos
 
 >>> leer_palabras("inputs/palabras.txt")[:3]
 ['eat', 'tea', 'ate']
-
-Pistas
-------
-- Usa un diccionario ``dict[clave, list[str]]`` para agrupar palabras.
-- ``tuple(sorted(palabra.lower()))`` puede servir como clave: las palabras
-  anagramas producen exactamente la misma tupla.
-- ``dict.setdefault(clave, []).append(palabra)`` es una forma cómoda de
-  crear y reutilizar la lista de cada grupo.
-- Para leer el archivo, usa ``with open(ruta, encoding="utf-8") as archivo:``.
 """
 
 from pathlib import Path
@@ -52,3 +43,14 @@ if __name__ == "__main__":
     print("Grupos de anagramas:")
     for grupo in grupos:
         print("  " + ", ".join(grupo))
+
+
+# -----------------------------------------------------------------------------
+# Pistas
+# -----------------------------------------------------------------------------
+# - Usa un diccionario dict[clave, list[str]] para agrupar palabras.
+# - tuple(sorted(palabra.lower())) puede servir como clave: las palabras
+#   anagramas producen exactamente la misma tupla.
+# - dict.setdefault(clave, []).append(palabra) es una forma cómoda de crear y
+#   reutilizar la lista de cada grupo.
+# - Para leer el archivo, usa with open(ruta, encoding="utf-8") as archivo:
