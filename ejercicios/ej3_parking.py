@@ -23,6 +23,7 @@ False
 'Plazas libres -> Grandes: 0, Medianas: 1, Pequeñas: 1'
 >>> len(parking)
 2
+"""
 
 class ParkingSystem:
     """Gestiona las plazas libres de un parking por tamaño de coche."""
