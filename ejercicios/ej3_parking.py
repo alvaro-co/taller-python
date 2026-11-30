@@ -6,9 +6,12 @@ Vas a modelar un parking con plazas de tres tamaños:
 - Tipo ``2``: plaza mediana.
 - Tipo ``3``: plaza pequeña.
 
-La clase debe recordar cuántas plazas libres queda de cada tipo y permitir
-aparcar coches de un tipo concreto.
-
+La clase tiene dos métodos: 
+- __init__(self, big, medium, small), inicializa el objeto ParkingSystem.
+- add_car(self, car_type), toma un valor car_type entre 1, 2 y 3 y si quedan
+  espacios del tipo de coche devuelve true y elimina ese espacio, si no quedan
+  espacios devuelve false. 
+  
 Ejemplo
 -------
 >>> parking = ParkingSystem(big=1, medium=1, small=1)
@@ -20,8 +23,6 @@ False
 'Plazas libres -> Grandes: 0, Medianas: 1, Pequeñas: 1'
 >>> len(parking)
 2
-"""
-
 
 class ParkingSystem:
     """Gestiona las plazas libres de un parking por tamaño de coche."""
