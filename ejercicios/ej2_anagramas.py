@@ -3,6 +3,9 @@
 Dos palabras son anagramas si contienen exactamente las mismas letras, aunque
 estén en distinto orden. Por ejemplo: ``amor``, ``roma``, ``ramo`` y ``mora``.
 
+Dada una lista de palabras devuelve una lista de listas que agrupe en cada celda
+las palabras que sean anagramas. 
+
 Ejemplos
 --------
 >>> agrupar_anagramas(["eat", "tea", "tan", "ate", "nat", "bat"])
