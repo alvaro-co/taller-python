@@ -1,5 +1,10 @@
 # Introducción a Python — Taller práctico
 
+> **Estás en la rama `soluciones`.** Aquí puedes consultar las soluciones
+> completas, pero te recomendamos intentar primero los ejercicios. Para volver
+> al taller sin spoilers, abre la
+> [rama principal](https://github.com/alvaro-co/intro-python-taller/tree/main).
+
 ¡Bienvenido/a! En este taller de **30 minutos** vas a pasar de C/C++ a escribir
 Python idiomático resolviendo cuatro ejercicios progresivos. No hace falta
 experiencia previa con Python: empezamos por lo básico y terminamos con clases
@@ -30,7 +35,7 @@ intro-python-taller/
 │   └── palabras.txt     # Palabras para el ejercicio de anagramas
 ├── ejercicios/          # Aquí escribirás tus soluciones
 ├── tests/               # Pruebas que comprueban tu código
-└── soluciones/          # No está en esta rama: enlace al final del README
+└── soluciones/          # Soluciones completas (¡spoilers!)
 ```
 
 ## 1. Instala Python 3.11 o superior
@@ -253,7 +258,15 @@ te servirán para el siguiente.
 ## Soluciones (¡spoilers!)
 
 Las soluciones están en una **rama separada** para que puedas intentarlo primero.
-No necesitas usar la terminal: puedes verlas directamente en GitHub.
+No necesitas usar la terminal: puedes verlas directamente en GitHub. También
+puedes ejecutar cada una desde la raíz del proyecto:
+
+```bash
+python soluciones/ej0_fizzbuzz.py
+python soluciones/ej1_palindromos.py
+python soluciones/ej2_anagramas.py
+python soluciones/ej3_parking.py
+```
 
 - [Abrir la carpeta de soluciones en la rama `soluciones`](https://github.com/alvaro-co/intro-python-taller/tree/soluciones/soluciones)
 - [Nivel 0 — FizzBuzz](https://github.com/alvaro-co/intro-python-taller/blob/soluciones/soluciones/ej0_fizzbuzz.py)
