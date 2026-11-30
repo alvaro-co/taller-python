@@ -2,9 +2,11 @@
 
 Un palíndromo es una palabra o frase que se lee igual de izquierda a derecha
 que de derecha a izquierda, ignorando espacios, signos de puntuación y
-mayúsculas. Por ejemplo: ``"Anita lava la tina"``.
+mayúsculas.
+Dado una cadena por ejemplo: ``"Anita lava la tina"``, devuelve
+True si la cadena es palindroma False si no, en este caso lo es.
 
-Ejemplos
+Más Ejemplos
 --------
 >>> es_palindromo("A man, a plan, a canal: Panama")
 True
