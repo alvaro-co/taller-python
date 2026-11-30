@@ -2,13 +2,15 @@
 
 Enunciado
 ---------
-Devuelve una lista de strings con los números del 1 al ``n``, ambos incluidos.
-Sustituye cada número según estas reglas:
+Dado un número entero n, devuelve un arreglo de cadenas de texto answer (indexado desde 1) donde:
 
-- Múltiplo de 3 → ``"Fizz"``
-- Múltiplo de 5 → ``"Buzz"``
-- Múltiplo de 3 y de 5 → ``"FizzBuzz"``
-- Cualquier otro número → el número convertido a string
+    answer[i] == "FizzBuzz" si i es divisible por 3 y por 5.
+
+    answer[i] == "Fizz" si i es divisible por 3.
+
+    answer[i] == "Buzz" si i es divisible por 5.
+
+    answer[i] == i (como una cadena de texto) si ninguna de las condiciones anteriores se cumple.
 
 Ejemplos
 --------
